@@ -70,7 +70,8 @@ Example when adding information and how to continue for any that’s not answere
 
 First entry -
 
-![ChatGPT 3.5 Character Creator Prompt](https://drive.google.com/file/d/1EKO5vgAYoLArlv_o3rBJHpAZz0rkjKSu/view?usp=share_link)
+
+![image](https://user-images.githubusercontent.com/130850544/236543435-4e73caff-fc18-45af-84e3-cf73b43728ad.png)
 
 
 
@@ -78,7 +79,8 @@ Second entry was just the difference of the “word original” My daughter was 
 
 Third Entry ( Second ) takes information from first and puts it in [ ] and then put part of prompt that it didn’t finish and enter
 
-![ChatGPT 3.5 Character Creator Continuation ](https://drive.google.com/file/d/1qkNPxOe6r8170BXRJibl3VHQc0dfj1Gq/view?usp=share_link)
+![New-chat (2)](https://user-images.githubusercontent.com/130850544/236544136-61ba6e72-5c9c-42a9-8a10-3b2a37c70854.png)
+
 
 
 
@@ -86,7 +88,8 @@ Third Entry ( Second ) takes information from first and puts it in [ ] and then 
 
 Example with No information added
 
-![ChatGPT 3.5 Character Generator ](https://drive.google.com/file/d/1SBCp8IzwcVrj977P8_N5X0pcdeeyDwKh/view?usp=share_link)
+![ChatGPT 3 5 Character Profile- No information added](https://user-images.githubusercontent.com/130850544/236545080-ef668ec4-c323-406e-854b-6c5645b5e789.png)
+
 
 
 
@@ -96,7 +99,8 @@ Example with adding information / not giving all information > output too long >
 
 
 
-![ChatGPT 3.5 Character Generator Prompt with little information given, generate different options, make full Profile ](https://drive.google.com/file/d/1wbbnhm48P8UyYHhutWQihuHfKHBWa2Y_/view?usp=share_link)
+![ChatGPT 3 5 Character Generator Prompt with little information given, generate different options, make full Profile image (1)](https://user-images.githubusercontent.com/130850544/236545742-7b3e2c96-c9ec-4ded-b4ac-65576824a1ca.png)
+
 
 ---
 
@@ -198,8 +202,10 @@ ChatGPT 4 Prompt { Longer }
 ---
 
 Using Longer Prompt made for ChatGPT 4 with ChatGPT3.5 can work but may require Some extra work on your end.
-![ChatGPT 4 Character and World Building Building Prompt on 3.5](https://drive.google.com/file/d/1fi8Ha6P-ixf-IcTiuBnDAHEbhmIXME_B/view?usp=share_link)
-Add make sure when needing to continue you say, “Continue from where you left off”
+
+![CharGen-for-User-Request- (1)](https://user-images.githubusercontent.com/130850544/236546104-392e6828-3725-4013-ae7e-c5d1405a46aa.png)
+
+you say, “Continue from where you left off”
 
 ---
 
@@ -209,7 +215,8 @@ Add make sure when needing to continue you say, “Continue from where you left 
 
 Now using Prompt for ChatGpt 4 / not adding information 
 
-![ChatGPT 4 Character and World Building Prompt  with no information ](https://drive.google.com/file/d/1j4apmjMUxP_eDV62ZJqUTcWgyx7pej6o/view?usp=share_link)
+![Dr-Amelia-s-Time-Traveler-Profile-](https://user-images.githubusercontent.com/130850544/236546353-43c59bf2-981e-45ff-9bbb-b6794662cae1.png)
+
 
 ---
 
@@ -222,4 +229,4 @@ Now using Prompt for ChatGpt 4 / not adding information
 ---
 
 ChatGPT4 - Adding information 
-![ChatGPT 4 Character and world Building Prompt with little information added](https://drive.google.com/file/d/1Ul5J7QfrrRmxmWWX5q_tEMU_QzCb49V5/view?usp=share_link)
+![Vivian-s-Space-Adventure-](https://user-images.githubusercontent.com/130850544/236546531-25464d85-7c39-482c-948e-7a26234748c1.png)
